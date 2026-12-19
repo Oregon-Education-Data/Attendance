@@ -1,0 +1,1389 @@
+[
+  {
+    "geoid": "4103600",
+    "census_name": "Harney County School District 4",
+    "ode_id": 2015,
+    "ode_name": "Harney County SD 4",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104170",
+    "census_name": "Diamond School District 7",
+    "ode_id": 2017,
+    "ode_name": "Diamond SD 7",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104290",
+    "census_name": "Double O School District 28",
+    "ode_id": 2021,
+    "ode_name": "Double O SD 28",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104380",
+    "census_name": "Drewsey School District 13",
+    "ode_id": 2019,
+    "ode_name": "Drewsey SD 13",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105020",
+    "census_name": "South Harney School District 33",
+    "ode_id": 2022,
+    "ode_name": "South Harney SD 33",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105310",
+    "census_name": "Frenchglen School District 16",
+    "ode_id": 2020,
+    "ode_name": "Frenchglen SD 16",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106960",
+    "census_name": "Juntura School District 12",
+    "ode_id": 2109,
+    "ode_name": "Juntura SD 12",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109690",
+    "census_name": "Pine Creek School District 5",
+    "ode_id": 2016,
+    "ode_name": "Pine Creek SD 5",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111910",
+    "census_name": "Suntex School District 10",
+    "ode_id": 2018,
+    "ode_name": "Suntex SD 10",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103630",
+    "census_name": "Harney County Union High School District 1J",
+    "ode_id": 2023,
+    "ode_name": "Harney County Union High SD 1J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100003",
+    "census_name": "Falls City School District 57",
+    "ode_id": 2193,
+    "ode_name": "Falls City SD 57",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100014",
+    "census_name": "Vale School District 84",
+    "ode_id": 2116,
+    "ode_name": "Vale SD 84",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100015",
+    "census_name": "Gervais School District 1",
+    "ode_id": 2137,
+    "ode_name": "Gervais SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100016",
+    "census_name": "Yamhill-Carlton School District 1",
+    "ode_id": 2251,
+    "ode_name": "Yamhill Carlton SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100019",
+    "census_name": "Harrisburg School District 7J",
+    "ode_id": 2099,
+    "ode_name": "Harrisburg SD 7J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100020",
+    "census_name": "North Santiam School District 29J",
+    "ode_id": 2143,
+    "ode_name": "North Santiam SD 29J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100021",
+    "census_name": "South Wasco County School District 1",
+    "ode_id": 2225,
+    "ode_name": "South Wasco County SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100023",
+    "census_name": "Hillsboro School District 1J",
+    "ode_id": 2239,
+    "ode_name": "Hillsboro SD 1J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100040",
+    "census_name": "Knappa School District 4",
+    "ode_id": 2262,
+    "ode_name": "Knappa SD 4",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100047",
+    "census_name": "Ione School District 2",
+    "ode_id": 3997,
+    "ode_name": "Ione SD R2",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4100048",
+    "census_name": "North Wasco School District 21",
+    "ode_id": 4131,
+    "ode_name": "North Wasco County SD 21",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4100640",
+    "census_name": "Myrtle Point School District 41",
+    "ode_id": 1968,
+    "ode_name": "Myrtle Point SD 41",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4100990",
+    "census_name": "Adel School District 21",
+    "ode_id": 2063,
+    "ode_name": "Adel SD 21",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101020",
+    "census_name": "Adrian School District 61",
+    "ode_id": 2113,
+    "ode_name": "Adrian SD 61",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101120",
+    "census_name": "Greater Albany School District 8J",
+    "ode_id": 2100,
+    "ode_name": "Greater Albany Public SD 8J",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4101200",
+    "census_name": "Alsea School District 7J",
+    "ode_id": 1899,
+    "ode_name": "Alsea SD 7J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101230",
+    "census_name": "Amity School District 4J",
+    "ode_id": 2252,
+    "ode_name": "Amity SD 4J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101350",
+    "census_name": "Annex School District 29",
+    "ode_id": 2111,
+    "ode_name": "Annex SD 29",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101470",
+    "census_name": "Arlington School District 3",
+    "ode_id": 2005,
+    "ode_name": "Arlington SD 3",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101500",
+    "census_name": "Arock School District 81",
+    "ode_id": 2115,
+    "ode_name": "Arock SD 81",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101560",
+    "census_name": "Ashland School District 5",
+    "ode_id": 2041,
+    "ode_name": "Ashland SD 5",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101590",
+    "census_name": "Ashwood School District 8",
+    "ode_id": 2051,
+    "ode_name": "Ashwood SD 8",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101620",
+    "census_name": "Astoria School District 1",
+    "ode_id": 1933,
+    "ode_name": "Astoria SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101660",
+    "census_name": "Athena-Weston School District 29J",
+    "ode_id": 2208,
+    "ode_name": "Athena-Weston SD 29RJ",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4101710",
+    "census_name": "Baker School District 5J",
+    "ode_id": 1894,
+    "ode_name": "Baker SD 5J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101740",
+    "census_name": "Burnt River School District 30J",
+    "ode_id": 1896,
+    "ode_name": "Burnt River SD 30J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101800",
+    "census_name": "Bandon School District 54",
+    "ode_id": 1969,
+    "ode_name": "Bandon SD 54",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101830",
+    "census_name": "Banks School District 13",
+    "ode_id": 2240,
+    "ode_name": "Banks SD 13",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101920",
+    "census_name": "Beaverton School District 48J",
+    "ode_id": 2243,
+    "ode_name": "Beaverton SD 48J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4101980",
+    "census_name": "Bend-La Pine Administrative School District 1",
+    "ode_id": 1976,
+    "ode_name": "Bend-LaPine Administrative SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102040",
+    "census_name": "Bethel School District 52",
+    "ode_id": 2088,
+    "ode_name": "Bethel SD 52",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102160",
+    "census_name": "Blachly School District 090",
+    "ode_id": 2095,
+    "ode_name": "Blachly SD 90",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4102190",
+    "census_name": "Black Butte School District 41",
+    "ode_id": 2052,
+    "ode_name": "Black Butte SD 41",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102310",
+    "census_name": "Brookings-Harbor School District 17",
+    "ode_id": 1974,
+    "ode_name": "Brookings-Harbor SD 17C",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4102490",
+    "census_name": "Harney County School District 3",
+    "ode_id": 2014,
+    "ode_name": "Harney County SD 3",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102580",
+    "census_name": "Butte Falls School District 91",
+    "ode_id": 2046,
+    "ode_name": "Butte Falls SD 91",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102610",
+    "census_name": "Camas Valley School District 21J",
+    "ode_id": 1995,
+    "ode_name": "Camas Valley SD 21J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102640",
+    "census_name": "Canby School District 86",
+    "ode_id": 1929,
+    "ode_name": "Canby SD 86",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102780",
+    "census_name": "Cascade School District 5",
+    "ode_id": 2139,
+    "ode_name": "Cascade SD 5",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102800",
+    "census_name": "Centennial School District 28J",
+    "ode_id": 2185,
+    "ode_name": "Centennial SD 28J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102840",
+    "census_name": "Central School District 13J",
+    "ode_id": 2191,
+    "ode_name": "Central SD 13J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102910",
+    "census_name": "Central Linn School District 552",
+    "ode_id": 2105,
+    "ode_name": "Central Linn SD 552",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4102940",
+    "census_name": "Central Point School District 6",
+    "ode_id": 2042,
+    "ode_name": "Central Point SD 6",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103260",
+    "census_name": "Clatskanie School District 6J",
+    "ode_id": 1945,
+    "ode_name": "Clatskanie SD 6J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103265",
+    "census_name": "Rainier School District 13",
+    "ode_id": 1946,
+    "ode_name": "Rainier SD 13",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103270",
+    "census_name": "Colton School District 53",
+    "ode_id": 1927,
+    "ode_name": "Colton SD 53",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103330",
+    "census_name": "Condon School District 25J",
+    "ode_id": 2006,
+    "ode_name": "Condon SD 25J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103390",
+    "census_name": "Coquille School District 8",
+    "ode_id": 1964,
+    "ode_name": "Coquille SD 8",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103420",
+    "census_name": "Corbett School District 39",
+    "ode_id": 2186,
+    "ode_name": "Corbett SD 39",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103480",
+    "census_name": "Corvallis School District 509J",
+    "ode_id": 1901,
+    "ode_name": "Corvallis SD 509J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103540",
+    "census_name": "Cove School District 15",
+    "ode_id": 2216,
+    "ode_name": "Cove SD 15",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103660",
+    "census_name": "Coos Bay School District 9",
+    "ode_id": 1965,
+    "ode_name": "Coos Bay SD 9",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103690",
+    "census_name": "Creswell School District 40",
+    "ode_id": 2086,
+    "ode_name": "Creswell SD 40",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103720",
+    "census_name": "Crook County School District",
+    "ode_id": 1970,
+    "ode_name": "Crook County SD",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103780",
+    "census_name": "Crow-Applegate-Lorane Sd 66",
+    "ode_id": 2089,
+    "ode_name": "Crow-Applegate-Lorane SD 66",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103840",
+    "census_name": "Culver School District 4",
+    "ode_id": 2050,
+    "ode_name": "Culver SD 4",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103860",
+    "census_name": "Dallas School District 2",
+    "ode_id": 2190,
+    "ode_name": "Dallas SD 2",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103940",
+    "census_name": "David Douglas School District 40",
+    "ode_id": 2187,
+    "ode_name": "David Douglas SD 40",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103960",
+    "census_name": "Douglas County SD 15",
+    "ode_id": 1993,
+    "ode_name": "Douglas County SD 15",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4103990",
+    "census_name": "Dayton School District 8",
+    "ode_id": 2253,
+    "ode_name": "Dayton SD 8",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104020",
+    "census_name": "Dayville School District 16J",
+    "ode_id": 2011,
+    "ode_name": "Dayville SD 16J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104350",
+    "census_name": "North Douglas School District 22",
+    "ode_id": 1996,
+    "ode_name": "North Douglas SD 22",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104410",
+    "census_name": "Dufur School District 29",
+    "ode_id": 2229,
+    "ode_name": "Dufur SD 29",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104500",
+    "census_name": "Eagle Point School District 9",
+    "ode_id": 2043,
+    "ode_name": "Eagle Point SD 9",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104530",
+    "census_name": "Echo School District 5",
+    "ode_id": 2203,
+    "ode_name": "Echo SD 5",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104590",
+    "census_name": "Elgin School District 23",
+    "ode_id": 2217,
+    "ode_name": "Elgin SD 23",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104620",
+    "census_name": "Elkton School District 34",
+    "ode_id": 1998,
+    "ode_name": "Elkton SD 34",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104700",
+    "census_name": "Estacada School District 108",
+    "ode_id": 1930,
+    "ode_name": "Estacada SD 108",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104740",
+    "census_name": "Eugene School District 4J",
+    "ode_id": 2082,
+    "ode_name": "Eugene SD 4J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4104950",
+    "census_name": "Fern Ridge School District 28J",
+    "ode_id": 2084,
+    "ode_name": "Fern Ridge SD 28J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105080",
+    "census_name": "Enterprise School District 21",
+    "ode_id": 2221,
+    "ode_name": "Enterprise SD 21",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105100",
+    "census_name": "Siuslaw School District 97J",
+    "ode_id": 2096,
+    "ode_name": "Siuslaw SD 97J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105160",
+    "census_name": "Forest Grove School District 15",
+    "ode_id": 2241,
+    "ode_name": "Forest Grove SD 15",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105250",
+    "census_name": "Fossil School District 21J",
+    "ode_id": 2248,
+    "ode_name": "Fossil SD 21J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105430",
+    "census_name": "Gaston School District 511J",
+    "ode_id": 2245,
+    "ode_name": "Gaston SD 511J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105610",
+    "census_name": "Gladstone School District 115",
+    "ode_id": 1931,
+    "ode_name": "Gladstone SD 115",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105640",
+    "census_name": "Glendale School District 77",
+    "ode_id": 2000,
+    "ode_name": "Glendale SD 77",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105670",
+    "census_name": "Glide School District 12",
+    "ode_id": 1992,
+    "ode_name": "Glide SD 12",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105760",
+    "census_name": "Central Curry School District 1",
+    "ode_id": 1972,
+    "ode_name": "Central Curry SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4105910",
+    "census_name": "Grants Pass School District 7",
+    "ode_id": 2054,
+    "ode_name": "Grants Pass SD 7",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106000",
+    "census_name": "Gresham-Barlow School District 1J",
+    "ode_id": 2183,
+    "ode_name": "Gresham-Barlow SD 10J",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4106120",
+    "census_name": "Harper School District 66",
+    "ode_id": 2114,
+    "ode_name": "Harper SD 66",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106270",
+    "census_name": "Helix School District 1",
+    "ode_id": 2201,
+    "ode_name": "Helix SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106300",
+    "census_name": "Hermiston School District 8",
+    "ode_id": 2206,
+    "ode_name": "Hermiston SD 8",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106510",
+    "census_name": "Hood River County School District 1",
+    "ode_id": 2024,
+    "ode_name": "Hood River County SD",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4106600",
+    "census_name": "Huntington School District 16J",
+    "ode_id": 1895,
+    "ode_name": "Huntington SD 16J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106630",
+    "census_name": "Imbler School District 11",
+    "ode_id": 2215,
+    "ode_name": "Imbler SD 11",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106710",
+    "census_name": "Jefferson School District 14J",
+    "ode_id": 2140,
+    "ode_name": "Jefferson SD 14J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106740",
+    "census_name": "Jefferson County School District 509J",
+    "ode_id": 2053,
+    "ode_name": "Jefferson County SD 509J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106750",
+    "census_name": "Jewell School District 8",
+    "ode_id": 1934,
+    "ode_name": "Jewell SD 8",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106780",
+    "census_name": "John Day School District 3",
+    "ode_id": 2008,
+    "ode_name": "John Day SD 3",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106820",
+    "census_name": "Jordan Valley School District 3",
+    "ode_id": 2107,
+    "ode_name": "Jordan Valley SD 3",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106870",
+    "census_name": "Joseph School District 6",
+    "ode_id": 2219,
+    "ode_name": "Joseph SD 6",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4106900",
+    "census_name": "Three Rivers School District",
+    "ode_id": 2055,
+    "ode_name": "Three Rivers/Josephine County SD",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4106930",
+    "census_name": "Junction City School District 69",
+    "ode_id": 2091,
+    "ode_name": "Junction City SD 69",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107020",
+    "census_name": "Klamath County School District",
+    "ode_id": 2057,
+    "ode_name": "Klamath County SD",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107080",
+    "census_name": "Klamath Falls City Schools",
+    "ode_id": 2056,
+    "ode_name": "Klamath Falls City Schools",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107200",
+    "census_name": "La Grande School District 1",
+    "ode_id": 2212,
+    "ode_name": "La Grande SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107230",
+    "census_name": "Lake Oswego School District 7J",
+    "ode_id": 1923,
+    "ode_name": "Lake Oswego SD 7J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107280",
+    "census_name": "Lakeview School District 7",
+    "ode_id": 2059,
+    "ode_name": "Lake County SD 7",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4107380",
+    "census_name": "Lebanon Community School District 9",
+    "ode_id": 2101,
+    "ode_name": "Lebanon Community SD 9",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107500",
+    "census_name": "Lincoln County School District",
+    "ode_id": 2097,
+    "ode_name": "Lincoln County SD",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107530",
+    "census_name": "Long Creek School District 17",
+    "ode_id": 2012,
+    "ode_name": "Long Creek SD 17",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107590",
+    "census_name": "Lowell School District 71",
+    "ode_id": 2092,
+    "ode_name": "Lowell SD 71",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107710",
+    "census_name": "Mapleton School District 32",
+    "ode_id": 2085,
+    "ode_name": "Mapleton SD 32",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107740",
+    "census_name": "Marcola School District 79J",
+    "ode_id": 2094,
+    "ode_name": "Marcola SD 79J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4107880",
+    "census_name": "McDermitt School District 51",
+    "status": "No attendance row"
+  },
+  {
+    "geoid": "4107980",
+    "census_name": "McKenzie School District 68",
+    "ode_id": 2090,
+    "ode_name": "McKenzie SD 68",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108010",
+    "census_name": "McMinnville School District 40",
+    "ode_id": 2256,
+    "ode_name": "McMinnville SD 40",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108040",
+    "census_name": "Medford School District 549",
+    "ode_id": 2048,
+    "ode_name": "Medford SD 549C",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4108100",
+    "census_name": "Santiam Canyon School District 129J",
+    "ode_id": 2104,
+    "ode_name": "Santiam Canyon SD 129J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108160",
+    "census_name": "Milton-Freewater School District 7",
+    "ode_id": 2205,
+    "ode_name": "Milton-Freewater Unified SD 7",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4108280",
+    "census_name": "Mitchell School District 55",
+    "ode_id": 2249,
+    "ode_name": "Mitchell SD 55",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108310",
+    "census_name": "Molalla River School District 35",
+    "ode_id": 1925,
+    "ode_name": "Molalla River SD 35",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108430",
+    "census_name": "Monroe School District 1J",
+    "ode_id": 1898,
+    "ode_name": "Monroe SD 1J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108460",
+    "census_name": "Monument School District 8",
+    "ode_id": 2010,
+    "ode_name": "Monument SD 8",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108520",
+    "census_name": "Morrow School District 1",
+    "ode_id": 2147,
+    "ode_name": "Morrow SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108550",
+    "census_name": "Mount Angel School District 91",
+    "ode_id": 2145,
+    "ode_name": "Mt Angel SD 91",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4108650",
+    "census_name": "Neah-Kah-Nie School District 56",
+    "ode_id": 2198,
+    "ode_name": "Neah-Kah-Nie SD 56",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108700",
+    "census_name": "Nestucca Valley School District 101J",
+    "ode_id": 2199,
+    "ode_name": "Nestucca Valley SD 101J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108720",
+    "census_name": "Newberg School District 29J",
+    "ode_id": 2254,
+    "ode_name": "Newberg SD 29J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108820",
+    "census_name": "North Bend School District 13",
+    "ode_id": 1966,
+    "ode_name": "North Bend SD 13",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108830",
+    "census_name": "North Clackamas School District 12",
+    "ode_id": 1924,
+    "ode_name": "North Clackamas SD 12",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108880",
+    "census_name": "North Marion School District 15",
+    "ode_id": 2141,
+    "ode_name": "North Marion SD 15",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4108940",
+    "census_name": "North Powder School District 8J",
+    "ode_id": 2214,
+    "ode_name": "North Powder SD 8J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109000",
+    "census_name": "Nyssa School District 26",
+    "ode_id": 2110,
+    "ode_name": "Nyssa SD 26",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109120",
+    "census_name": "Oakland School District 1",
+    "ode_id": 1990,
+    "ode_name": "Oakland SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109150",
+    "census_name": "Oakridge School District 76",
+    "ode_id": 2093,
+    "ode_name": "Oakridge SD 76",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109270",
+    "census_name": "Ontario School District 8",
+    "ode_id": 2108,
+    "ode_name": "Ontario SD 8C",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4109330",
+    "census_name": "Oregon City School District 62",
+    "ode_id": 1928,
+    "ode_name": "Oregon City SD 62",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109430",
+    "census_name": "Paisley School District 11",
+    "ode_id": 2060,
+    "ode_name": "Paisley SD 11",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109480",
+    "census_name": "Parkrose School District 3",
+    "ode_id": 2181,
+    "ode_name": "Parkrose SD 3",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109510",
+    "census_name": "Pendleton School District 16",
+    "ode_id": 2207,
+    "ode_name": "Pendleton SD 16",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109530",
+    "census_name": "Perrydale School District 21",
+    "ode_id": 2192,
+    "ode_name": "Perrydale SD 21",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109600",
+    "census_name": "Philomath School District 17J",
+    "ode_id": 1900,
+    "ode_name": "Philomath SD 17J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109630",
+    "census_name": "Phoenix-Talent School District 4",
+    "ode_id": 2039,
+    "ode_name": "Phoenix-Talent SD 4",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109660",
+    "census_name": "Pilot Rock School District 2",
+    "ode_id": 2202,
+    "ode_name": "Pilot Rock SD 2",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109720",
+    "census_name": "Pine-Eagle School District 61",
+    "ode_id": 1897,
+    "ode_name": "Pine Eagle SD 61",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109750",
+    "census_name": "Pinehurst School District 94",
+    "ode_id": 2047,
+    "ode_name": "Pinehurst SD 94",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109870",
+    "census_name": "Pleasant Hill School District 1",
+    "ode_id": 2081,
+    "ode_name": "Pleasant Hill SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4109960",
+    "census_name": "Plush School District 18",
+    "ode_id": 2062,
+    "ode_name": "Plush SD 18",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110020",
+    "census_name": "Port Orford-Langlois School District 2J",
+    "ode_id": 1973,
+    "ode_name": "Port Orford-Langlois SD 2CJ",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4110040",
+    "census_name": "Portland School District 1J",
+    "ode_id": 2180,
+    "ode_name": "Portland SD 1J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110080",
+    "census_name": "Powers School District 31",
+    "ode_id": 1967,
+    "ode_name": "Powers SD 31",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110110",
+    "census_name": "Prairie City School District 4",
+    "ode_id": 2009,
+    "ode_name": "Prairie City SD 4",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110200",
+    "census_name": "Prospect School District 59",
+    "ode_id": 2045,
+    "ode_name": "Prospect SD 59",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110350",
+    "census_name": "Redmond School District 2J",
+    "ode_id": 1977,
+    "ode_name": "Redmond SD 2J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110410",
+    "census_name": "Reedsport School District 105",
+    "ode_id": 2001,
+    "ode_name": "Reedsport SD 105",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110520",
+    "census_name": "Reynolds School District 7",
+    "ode_id": 2182,
+    "ode_name": "Reynolds SD 7",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110530",
+    "census_name": "Riddle School District 70",
+    "ode_id": 1999,
+    "ode_name": "Riddle SD 70",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110560",
+    "census_name": "Riverdale School District 51J",
+    "ode_id": 2188,
+    "ode_name": "Riverdale SD 51J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110680",
+    "census_name": "Rogue River School District 35",
+    "ode_id": 2044,
+    "ode_name": "Rogue River SD 35",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110710",
+    "census_name": "Douglas County SD 4",
+    "ode_id": 1991,
+    "ode_name": "Douglas County SD 4",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110820",
+    "census_name": "Salem-Keizer School District 24J",
+    "ode_id": 2142,
+    "ode_name": "Salem-Keizer SD 24J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110890",
+    "census_name": "Oregon Trail School District 46",
+    "ode_id": 1926,
+    "ode_name": "Oregon Trail SD 46",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4110980",
+    "census_name": "Scappoose School District 1J",
+    "ode_id": 1944,
+    "ode_name": "Scappoose SD 1J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111040",
+    "census_name": "Scio School District 95",
+    "ode_id": 2103,
+    "ode_name": "Scio SD 95",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111100",
+    "census_name": "Seaside School District 10",
+    "ode_id": 1935,
+    "ode_name": "Seaside SD 10",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111220",
+    "census_name": "Sheridan School District 48J",
+    "ode_id": 2257,
+    "ode_name": "Sheridan SD 48J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111250",
+    "census_name": "Sherman School District 1",
+    "ode_id": 2195,
+    "ode_name": "Sherman County SD",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4111290",
+    "census_name": "Sherwood School District 88J",
+    "ode_id": 2244,
+    "ode_name": "Sherwood SD 88J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111400",
+    "census_name": "North Lake School District 14",
+    "ode_id": 2061,
+    "ode_name": "North Lake SD 14",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111450",
+    "census_name": "Silver Falls School District 4J",
+    "ode_id": 2138,
+    "ode_name": "Silver Falls SD 4J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111490",
+    "census_name": "Sisters School District 6",
+    "ode_id": 1978,
+    "ode_name": "Sisters SD 6",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111580",
+    "census_name": "South Lane School District 45J",
+    "ode_id": 2087,
+    "ode_name": "South Lane SD 45J3",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4111610",
+    "census_name": "South Umpqua School District 19",
+    "ode_id": 1994,
+    "ode_name": "South Umpqua SD 19",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111640",
+    "census_name": "Spray School District 1",
+    "ode_id": 2247,
+    "ode_name": "Spray SD 1",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111670",
+    "census_name": "Springfield School District 19",
+    "ode_id": 2083,
+    "ode_name": "Springfield SD 19",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111720",
+    "census_name": "St. Helens School District 502",
+    "ode_id": 1948,
+    "ode_name": "St Helens SD 502",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111760",
+    "census_name": "St. Paul School District 45",
+    "ode_id": 2144,
+    "ode_name": "St Paul SD 45",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111790",
+    "census_name": "Stanfield School District 61",
+    "ode_id": 2209,
+    "ode_name": "Stanfield SD 61",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111940",
+    "census_name": "Sutherlin School District 130",
+    "ode_id": 2003,
+    "ode_name": "Sutherlin SD 130",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4111970",
+    "census_name": "Sweet Home School District 55",
+    "ode_id": 2102,
+    "ode_name": "Sweet Home SD 55",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4112240",
+    "census_name": "Tigard-Tualatin School District 23J",
+    "ode_id": 2242,
+    "ode_name": "Tigard-Tualatin SD 23J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4112320",
+    "census_name": "Tillamook School District 9",
+    "ode_id": 2197,
+    "ode_name": "Tillamook SD 9",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4112360",
+    "census_name": "Troy School District 54",
+    "ode_id": 2222,
+    "ode_name": "Troy SD 54",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4112540",
+    "census_name": "Ukiah School District 80",
+    "ode_id": 2210,
+    "ode_name": "Ukiah SD 80R",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4112600",
+    "census_name": "Umatilla School District 6",
+    "ode_id": 2204,
+    "ode_name": "Umatilla SD 6R",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4112690",
+    "census_name": "Union School District 5",
+    "ode_id": 2213,
+    "ode_name": "Union SD 5",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4112930",
+    "census_name": "Vernonia School District 47J",
+    "ode_id": 1947,
+    "ode_name": "Vernonia SD 47J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4112990",
+    "census_name": "Wallowa School District 12",
+    "ode_id": 2220,
+    "ode_name": "Wallowa SD 12",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4113080",
+    "census_name": "Warrenton-Hammond School District 30",
+    "ode_id": 1936,
+    "ode_name": "Warrenton-Hammond SD 30",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4113170",
+    "census_name": "West Linn School District 3J",
+    "ode_id": 1922,
+    "ode_name": "West Linn-Wilsonville SD 3J",
+    "status": "Reviewed naming variant"
+  },
+  {
+    "geoid": "4113350",
+    "census_name": "Willamina School District 30J",
+    "ode_id": 2255,
+    "ode_name": "Willamina SD 30J",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4113490",
+    "census_name": "Winston-Dillard School District 116",
+    "ode_id": 2002,
+    "ode_name": "Winston-Dillard SD 116",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4113530",
+    "census_name": "Woodburn School District 103",
+    "ode_id": 2146,
+    "ode_name": "Woodburn SD 103",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4113650",
+    "census_name": "Yoncalla School District 32",
+    "ode_id": 1997,
+    "ode_name": "Yoncalla SD 32",
+    "status": "Direct name match"
+  },
+  {
+    "geoid": "4199997",
+    "census_name": "School District Not Defined",
+    "status": "Excluded: geographic placeholder"
+  },
+  {
+    "ode_id": 3477,
+    "ode_name": "ODE YCEP District",
+    "status": "Not mapped: no matching geographic school district"
+  }
+]

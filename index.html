@@ -1,0 +1,235 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Oregon School District Chronic Absenteeism</title>
+<meta name="description" content="Explore published first-period 2026–27 chronic absenteeism rates by Oregon school district.">
+<style>
+:root{color-scheme:light;--ink:#202725;--muted:#626d68;--line:#dedbd5;--bg:#f7f7f2;--paper:#fff;--accent:#751d31;--focus:#007e89}
+*{box-sizing:border-box}[hidden]{display:none!important}body{margin:0;font-family:Inter,system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;color:var(--ink);background:var(--bg);font-size:15px;line-height:1.45}button,input{font:inherit}button{cursor:pointer}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--focus);outline-offset:2px}button:disabled{cursor:default;opacity:.5}a{color:#435c56;text-underline-offset:2px}.shell{display:flex;min-height:100dvh;flex-direction:column}.top{padding:16px 25px 17px 27px;background:var(--paper);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:25px}.title{font-size:clamp(22px,2.3vw,33px);line-height:1.15;letter-spacing:-.035em;font-weight:720;margin:0 0 5px}.subtitle{font-size:14px;color:var(--muted);margin:0}.state-stat{border-left:1px solid var(--line);padding-left:21px;display:flex;align-items:center;gap:11px;flex:none}.state-rate{font-size:30px;font-weight:750;letter-spacing:-1px;color:var(--accent);font-variant-numeric:tabular-nums}.state-label{max-width:125px;font-size:12.5px;color:var(--muted);line-height:1.35}.workspace{display:grid;grid-template-columns:minmax(0,1fr) 344px;min-height:600px;flex:1;height:calc(100dvh - 100px)}.map-stage{position:relative;min-width:0;min-height:0;overflow:hidden;background:#e9eeec;display:flex;flex-direction:column}.map-viewport{position:relative;flex:1;min-height:0;overflow:hidden}.fallback-map,#maplibre{position:absolute;inset:0;width:100%;height:100%}.fallback-map{display:block;cursor:grab;touch-action:none;outline:none}.fallback-map.dragging{cursor:grabbing}.maplibre-hidden{visibility:hidden;pointer-events:none}.district-shape{stroke:#777068;stroke-width:.7;vector-effect:non-scaling-stroke;cursor:pointer;transition:fill-opacity .12s}.district-shape.hover{stroke:#142f42;stroke-width:2.2;fill-opacity:1}.district-shape.selected{stroke:#142f42;stroke-width:2.8;fill-opacity:1}.overlap-outline{cursor:pointer;pointer-events:stroke;stroke-width:2.6;stroke-dasharray:7 4;vector-effect:non-scaling-stroke;stroke:#9d652d;fill:none}.overlap-fill{pointer-events:none;stroke:#24313b;stroke-width:2.8;stroke-dasharray:6 3;vector-effect:non-scaling-stroke;fill-opacity:.8}.map-controls{position:absolute;left:18px;top:18px;display:grid;border:1px solid #d7d8d1;border-radius:9px;overflow:hidden;z-index:4;box-shadow:0 2px 9px #17222617;background:white}.map-controls button{background:white;color:var(--ink);width:39px;height:39px;display:grid;place-items:center;border:0;line-height:1;font-size:24px}.map-controls button+button{border-top:1px solid #e2e3de}.map-controls button:hover{background:#f2f4f0}.map-controls button:last-child{font-size:19px}.zoom-icon{font-family:Arial,sans-serif}.legend{position:relative;background:#fffefc;border-top:1px solid #deded5;z-index:5;width:100%;padding:11px 18px 12px;flex:none;display:grid;gap:8px}.legend h2{font-size:12px;font-weight:700;margin:0;line-height:1.2}.legend ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;column-gap:16px;row-gap:6px}.legend li{display:flex;align-items:center;gap:8px;font-size:12px;line-height:1.2;color:#414941}.swatch{width:20px;height:12px;flex:none;border-radius:2px;border:1px solid #0002}.legend hr{display:none}.hatch{background:#d5d8d5}.outline-swatch{width:20px;height:12px;flex:none;border:2px dashed #9d652d;border-radius:2px}.map-credit{position:absolute;bottom:3px;right:8px;z-index:3;font-size:10px;color:#4c5954;padding:2px 5px;background:#ffffffc7;border-radius:2px}.basemap-status{position:absolute;top:20px;right:18px;z-index:4;font-size:11px;background:#fffefbe8;color:#63706a;border:1px solid #e0e0d7;border-radius:5px;padding:5px 8px}.sidebar{background:#fff;border-left:1px solid var(--line);display:flex;flex-direction:column;min-height:0;overflow-y:auto;position:relative;z-index:7}.panel{padding:21px 20px}.search-wrap{position:relative;padding:18px 20px 17px;border-bottom:1px solid #e8e8e0}.search-label{display:block;font-size:12px;font-weight:700;color:#414943;margin-bottom:5px}.search-input{width:100%;min-width:0;border:1px solid #cfd2cc;border-radius:7px;padding:11px 32px 11px 12px;background:#fafbf9;color:var(--ink);font-size:14px}.clear-search{position:absolute;right:28px;top:46px;border:none;padding:0;width:24px;height:30px;color:#66706a;background:transparent;font-size:18px}.results{position:absolute;left:20px;right:20px;top:89px;max-height:257px;overflow:auto;background:white;z-index:20;border:1px solid #d9ded8;border-radius:7px;box-shadow:0 8px 18px #22372b21;list-style:none;margin:0;padding:3px}.results[hidden]{display:none}.results button{width:100%;background:#fff;text-align:left;border:0;font-size:13px;padding:9px;border-radius:4px;color:var(--ink);display:flex;justify-content:space-between;gap:6px}.results button:hover,.results button:focus{background:#f3f5f2}.result-rate{color:#68726b;flex:none}.no-result{padding:10px;font-size:13px;color:var(--muted)}.section-top{display:flex;align-items:flex-start;justify-content:space-between;gap:8px}.district-title{font-size:21px;line-height:1.22;font-weight:730;letter-spacing:-.025em;margin:0;overflow-wrap:anywhere}.mode{font-size:12px;color:#66736e;margin:6px 0 16px}.clear-selection{border:1px solid #e3e5e0;background:white;font-size:12px;padding:5px 9px;border-radius:6px;color:#4e5d55;white-space:nowrap}.clear-selection[hidden]{display:none}.district-stats{padding:15px 0 13px;border-bottom:1px solid #e7e8e3;display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat-main{border-left:3px solid #777;padding-left:10px}.stat-caption{font-size:11.5px;color:#65716a;line-height:1.2;margin:0 0 5px}.big-rate{font-size:30px;font-weight:760;letter-spacing:-.7px;line-height:1.1;font-variant-numeric:tabular-nums}.big-rate.long{font-size:18px;letter-spacing:0}.big-count{font-size:22px;line-height:1.5;font-weight:700;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.big-count.long{font-size:16px}.group-head{font-size:13px;font-weight:700;margin:18px 0 10px}.demographics{display:grid;gap:12px}.group-row{display:grid;grid-template-columns:1fr auto;gap:5px 9px;align-items:end;font-size:13px}.group-name{color:#424a46;line-height:1.25}.group-rate{font-weight:660;font-variant-numeric:tabular-nums;font-size:13px;white-space:nowrap}.group-rate.missing{font-weight:480;color:#777;}.track{grid-column:1/-1;height:5px;border-radius:3px;background:#eceee9;overflow:hidden}.track-fill{height:100%;background:#ad4d43;border-radius:3px}.track-fill.unavailable{width:0!important}.panel-note{font-size:12px;color:var(--muted);padding-top:13px;margin:0;line-height:1.4}.empty{margin:0 0 20px;color:#69746d;font-size:14px;line-height:1.55}.empty-card{background:#f7f9f5;border:1px solid #e0e5dd;border-radius:9px;padding:17px;margin-top:15px;line-height:1.5;font-size:13px;color:#485b50}.empty-card strong{display:block;color:#243b31;margin-bottom:5px;font-size:14px}.overlap-control{padding:14px 20px 14px;border-top:1px solid #e9eae4;border-bottom:1px solid #e9eae4}.overlap-control button{display:flex;gap:8px;align-items:center;background:none;border:0;padding:0;text-align:left;font-size:12.5px;color:#495b51;width:100%}.overlap-control button:hover{text-decoration:underline}.overlap-control button .outline-swatch{width:15px;height:11px}.small-help{font-size:11px;line-height:1.35;color:#758078;margin:5px 0 0 23px}.method{margin-top:auto;border-top:1px solid #e8e8e0;padding:16px 20px 19px;font-size:12px;color:#6d746d;line-height:1.55}.method summary{font-weight:700;color:#4b5d52;cursor:pointer}.method p{margin:8px 0 0}.method a{font-weight:570}.source-line{font-size:11px;color:#687168;padding:8px 13px;background:#fff;border-top:1px solid #e1e4df}.source-line a{text-decoration:none}.skip-link{position:absolute;left:-999px}.skip-link:focus{left:8px;top:8px;background:white;padding:10px;z-index:100}.maplibregl-ctrl-attrib{font-size:10px!important;max-width:350px}.maplibregl-ctrl-bottom-right{right:10px!important;bottom:2px!important}
+@media(max-width:780px){.top{padding:14px 16px;align-items:flex-start;gap:10px}.title{font-size:21px}.state-stat{padding-left:10px;display:block;border:0}.state-rate{font-size:25px}.state-label{font-size:10.5px;max-width:92px}.subtitle{font-size:12px}.workspace{height:auto;display:flex;flex-direction:column;min-height:0}.map-stage{height:61vh;min-height:415px;max-height:690px}.sidebar{border-left:0;border-top:1px solid var(--line);overflow:visible}.legend{padding:9px 12px;width:100%;gap:6px}.legend li{font-size:11px;gap:6px}.legend h2{font-size:12px}.legend ul{column-gap:11px;row-gap:4px}.legend hr{margin:7px 0}.map-controls{left:10px;top:12px}.map-controls button{width:36px;height:36px}.basemap-status{right:10px;top:12px;font-size:10px}.panel{padding:18px}.search-wrap{padding:14px 18px}.clear-search{right:25px;top:42px}.district-stats{grid-template-columns:1fr 1fr}.method{padding-bottom:18px}.results{left:18px;right:18px;top:82px}.overlap-control{padding:12px 18px}.source-line{font-size:10px}}
+@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#district-search">Skip to district search</a>
+<main class="shell">
+<header class="top">
+ <div><h1 class="title">Oregon School District Chronic Absenteeism</h1>
+ <p class="subtitle">2026–27 school year · First period through October 1, 2026</p></div>
+ <div class="state-stat" title="Statewide rate reported in the ODE workbook"><span class="state-rate">24.4%</span><span class="state-label">Statewide chronic absenteeism</span></div>
+</header>
+<div class="workspace">
+ <section class="map-stage" aria-label="Interactive Oregon school district map">
+  <div class="map-viewport">
+  <svg id="fallback-map" class="fallback-map" xmlns="http://www.w3.org/2000/svg" aria-label="Oregon district boundaries, colored by total chronic absenteeism" role="img"><g id="district-layer"></g><g id="overlap-layer"></g><g id="highlight-layer" pointer-events="none"></g></svg>
+  <div id="maplibre" class="maplibre-hidden" aria-label="Interactive street basemap"></div>
+  <div class="map-controls" aria-label="Map zoom">
+   <button id="zoom-in" aria-label="Zoom in" title="Zoom in"><span class="zoom-icon">+</span></button>
+   <button id="zoom-out" aria-label="Zoom out" title="Zoom out"><span class="zoom-icon">−</span></button>
+   <button id="reset" aria-label="Reset to statewide view" title="Reset to statewide view">⟳</button>
+  </div>
+  <div id="map-status" class="basemap-status" role="status">Loading district data…</div>
+  <div class="map-credit" id="map-credit">District boundaries: U.S. Census Bureau, 2026</div>
+  </div>
+  <aside class="legend" aria-label="Chronic absenteeism color legend">
+   <h2>Chronic absenteeism</h2><ul id="legend-list"></ul><hr>
+   <ul><li><span class="swatch hatch"></span> N/A</li><li><span class="outline-swatch"></span> Overlapping high school district</li></ul>
+  </aside>
+ </section>
+ <aside class="sidebar" aria-label="District data">
+  <div class="search-wrap">
+   <label for="district-search" class="search-label">Find a district</label>
+   <input id="district-search" type="search" class="search-input" autocomplete="off" placeholder="Search district name" aria-controls="search-results"><button id="clear-search" type="button" class="clear-search" aria-label="Clear district search" hidden>×</button>
+   <ul id="search-results" class="results" hidden></ul>
+  </div>
+  <section id="district-panel" class="panel" aria-live="polite">
+   <div class="section-top"><h2 id="district-title" class="district-title">District details</h2><button id="clear-selection" class="clear-selection" hidden>Clear</button></div>
+   <p id="mode" class="mode"></p>
+   <div id="empty-view">
+    <p class="empty">Hover over a school district to view its chronic absenteeism rate and demographic breakdown. Click a district to keep its information open.</p>
+    <div class="empty-card"><strong>Reading the map</strong>Darker shading indicates higher district-wide chronic absenteeism. Demographic rates appear only in the district detail panel.</div>
+   </div>
+   <div id="detail-view" hidden>
+    <div class="district-stats">
+     <div id="stat-main" class="stat-main"><p class="stat-caption">Chronic absenteeism</p><div id="total-rate" class="big-rate"></div></div>
+     <div><p class="stat-caption">Students included</p><div id="students" class="big-count"></div></div>
+    </div>
+    <h3 class="group-head">Chronic absenteeism by race/ethnicity</h3>
+    <div id="demographics" class="demographics"></div>
+    <p id="panel-note" class="panel-note"></p>
+   </div>
+  </section>
+  <div class="overlap-control"><button id="harney-button"><span class="outline-swatch"></span><span>Harney County Union High SD 1J · 22.3%</span></button><p class="small-help">Its geographic boundary overlaps elementary districts. Select to view its rate separately.</p></div>
+  <div class="method">
+   <details><summary>Data and methodology</summary>
+    <p>Source: Oregon Department of Education, 2026–27 First Period Periodic Attendance.</p>
+    <p>Reporting period: July 1 through October 1, 2026. Students included were enrolled for at least 10 days during the period. Chronic absenteeism means attending 90% or fewer of enrolled days.</p>
+    <p>Demographic data are displayed where available. N/A indicates data that are unavailable or suppressed. Data are often suppressed for small student populations to protect student privacy. Published bounded values, such as &lt;5%, are retained.</p>
+    <p>District boundaries: U.S. Census Bureau 2026 TIGER/Line, January 1, 2026 vintage. 196 reported districts matched to geographic boundaries. McDermitt has no reported attendance record. The non-geographic ODE YCEP reporting district is not shown; a Census “school district not defined” placeholder was excluded. Harney County's overlapping high school district is separately selectable.</p>
+    <p>First-period rates are not directly comparable to annual regular attendance reporting. The statewide rate is the published state row, not an arithmetic average of districts.</p>
+    <p><a href="https://www.census.gov/geographies/mapping-files/time-series/geo/tiger-line-file.html" target="_blank" rel="noopener">Boundary source</a> · <a href="https://www.oregon.gov/ode/" target="_blank" rel="noopener">Oregon Department of Education</a></p>
+   </details>
+  </div>
+ </aside>
+</div>
+<footer class="source-line">Source: Oregon Department of Education · First Period Periodic Attendance, 2026–27</footer>
+</main>
+<script>
+'use strict';
+async function startMap(){
+ const paths=["data/districts-00.bin", "data/districts-01.bin", "data/districts-02.bin", "data/districts-03.bin", "data/districts-04.bin", "data/districts-05.bin", "data/districts-06.bin", "data/districts-07.bin"];
+ const buffers=await Promise.all(paths.map(async path=>{const r=await fetch(path);if(!r.ok)throw new Error('Unable to load '+path);return new Uint8Array(await r.arrayBuffer())}));
+ const bytes=new Uint8Array(buffers.reduce((n,b)=>n+b.length,0));let offset=0;for(const b of buffers){bytes.set(b,offset);offset+=b.length;}
+ const decompressed=await new Response(new Blob([bytes]).stream().pipeThrough(new DecompressionStream('gzip'))).json();
+ initializeMap(decompressed);
+}
+function initializeMap(data){
+
+const groupNames=['Black/African American','Hispanic/Latino','White','Asian','American Indian/Alaska Native'];
+const bins=[{limit:15,label:'Below 15%',color:'#FFF1BD'},{limit:20,label:'15%–<20%',color:'#FED58A'},{limit:25,label:'20%–<25%',color:'#F5A451'},{limit:30,label:'25%–<30%',color:'#DC673B'},{limit:35,label:'30%–<35%',color:'#B72D35'},{limit:Infinity,label:'35% and above',color:'#781831'}];
+const unavailable='#d5d8d5', el=id=>document.getElementById(id), NS='http://www.w3.org/2000/svg';
+const features=data.features;
+const byId=new Map(features.map(f=>[f.properties.geoid,f]));
+const ordered=features.slice().sort((a,b)=>a.properties.name.localeCompare(b.properties.name));
+const harney=features.find(x=>x.properties.kind==='scsd');
+function exactRate(v){return typeof v==='number'&&Number.isFinite(v)}
+function rateText(v){if(exactRate(v))return v.toFixed(1)+'%';if(v===null||v===undefined||v==='*')return 'N/A';return String(v)+'%'}
+function color(v){if(v==='<5')return bins[0].color;if(v==='>95')return bins[5].color;if(!exactRate(v))return unavailable;return bins.find(b=>v<b.limit).color}
+function countText(v){return typeof v==='number'?v.toLocaleString('en-US'):'N/A'}
+function add(tag,parent,attrs={},text){const n=document.createElement(tag);for(const [k,v] of Object.entries(attrs))n.setAttribute(k,v);if(text!==undefined)n.textContent=text;parent.append(n);return n}
+for(const bin of bins){const li=add('li',el('legend-list'));const s=add('span',li,{class:'swatch'});s.style.background=bin.color;li.append(document.createTextNode(bin.label))}
+for(const f of features)f.properties.color=color(f.properties.total);
+let pinned=null,hover=null,active=null,onlineMap=null,onlineReady=false;
+const shapeMap=new Map(),fallback=el('fallback-map'),base=el('district-layer'),over=el('overlap-layer'),high=el('highlight-layer');
+const pathMap=new Map();
+function panel(id){const f=id&&byId.get(id);if(!f){el('district-title').textContent='District details';el('empty-view').hidden=false;el('detail-view').hidden=true;el('mode').textContent='';el('clear-selection').hidden=true;return}
+ const d=f.properties,r=rateText(d.total),n=countText(d.students);
+ el('empty-view').hidden=true;el('detail-view').hidden=false;
+ el('district-title').textContent=d.name;el('mode').textContent=pinned?'Selected district':'District preview';el('clear-selection').hidden=!pinned;
+ el('stat-main').style.borderColor=color(d.total);
+ el('total-rate').textContent=r;el('total-rate').classList.toggle('long',r.length>7);el('total-rate').style.color=exactRate(d.total)||d.total==='<5'||d.total==='>95'?'#732236':'#626b65';
+ el('students').textContent=n;el('students').classList.toggle('long',n.length>7);
+ el('demographics').replaceChildren();
+ for(const g of groupNames){const val=d.groups[g],row=add('div',el('demographics'),{class:'group-row'});add('span',row,{class:'group-name'},g);
+  add('span',row,{class:'group-rate'+(exactRate(val)||val==='<5'||val==='>95'?'':' missing')},rateText(val));
+  const track=add('div',row,{class:'track','aria-hidden':'true'}),bar=add('div',track,{class:'track-fill'+(exactRate(val)?'':' unavailable')});if(exactRate(val))bar.style.width=Math.min(100,Math.max(0,val))+'%';
+ }
+ let note=d.status==='No district record in attendance file'?'This geographic district has no corresponding attendance record.':d.kind==='scsd'?'Overlapping high school district; shown separately from elementary district shading.':Object.values(d.groups).some(x=>x==='*')?'N/A indicates a value that was not published.':'';
+ if(d.total==='*'&&!note)note='The total rate is not available.';
+ el('panel-note').textContent=note;el('panel-note').hidden=!note;
+}
+function activeDistrict(){return pinned||hover}
+function renderState(id){
+ if(active&&shapeMap.has(active))shapeMap.get(active).classList.remove('hover','selected');
+ active=id;
+ if(id&&shapeMap.has(id))shapeMap.get(id).classList.add(pinned?'selected':'hover');
+ high.replaceChildren();
+ if(id){const f=byId.get(id);if(f.properties.kind==='scsd'){const p=document.createElementNS(NS,'path');p.setAttribute('d',pathMap.get(id));p.setAttribute('class','overlap-fill');p.setAttribute('fill',color(f.properties.total));p.setAttribute('fill-rule','evenodd');high.append(p)}else{const p=document.createElementNS(NS,'path');p.setAttribute('d',pathMap.get(id));p.setAttribute('fill','none');p.setAttribute('stroke','#13314a');p.setAttribute('stroke-width','2.4');p.setAttribute('vector-effect','non-scaling-stroke');high.append(p)}}
+ if(onlineReady){
+  try{
+   onlineMap.setFilter('selected-border',['==',['get','geoid'],id||'']);
+   onlineMap.setFilter('hs-active',['all',['==',['get','kind'],'scsd'],['==',['get','geoid'],id||'']]);
+  }catch(e){}
+ }
+ panel(id);
+}
+function setHover(id){if(!pinned&&id!==hover){hover=id;renderState(activeDistrict())}}
+function pin(id,fly=false){pinned=id;hover=null;renderState(id);if(fly)focusDistrict(id);}
+function clear(){pinned=null;hover=null;renderState(null);}
+el('clear-selection').addEventListener('click',clear);
+el('harney-button').addEventListener('click',()=>pin(harney.properties.geoid,true));
+
+// A fully interactive, self-contained boundary map stays available even if
+// the external street basemap or WebGL cannot load.
+const mercY=lat=>Math.log(Math.tan(Math.PI/4+lat*Math.PI/360))*180/Math.PI;
+const allBounds=[Infinity,Infinity,-Infinity,-Infinity];
+for(const f of features)for(const poly of f.geometry.coordinates)for(const ring of poly)for(const [lon,lat] of ring){allBounds[0]=Math.min(allBounds[0],lon);allBounds[1]=Math.min(allBounds[1],lat);allBounds[2]=Math.max(allBounds[2],lon);allBounds[3]=Math.max(allBounds[3],lat)}
+const factor=110, left=allBounds[0],north=mercY(allBounds[3]);
+function project(lon,lat){return [(lon-left)*factor,(north-mercY(lat))*factor]}
+const [wholeW,wholeH]=project(allBounds[2],allBounds[1]);
+const initial=[-30,-30,wholeW+60,wholeH+60];
+let box=initial.slice();
+function setBox(){fallback.setAttribute('viewBox',box.join(' '))}
+setBox();
+function makePath(geom){
+ let path='';
+ for(const poly of geom.coordinates)for(const ring of poly){let last='',first=true;for(const [lon,lat] of ring){const [x,y]=project(lon,lat),cur=(Math.round(x*20)/20)+','+(Math.round(y*20)/20);if(cur!==last){path+=(first?'M':'L')+cur;first=false;last=cur}}path+='Z'}
+ return path;
+}
+const defs=document.createElementNS(NS,'defs');defs.innerHTML='<pattern id="missing-pattern" patternUnits="userSpaceOnUse" width="6" height="6"><rect width="6" height="6" fill="#d5d8d5"/><path d="M-1,1 L1,-1 M0,6 L6,0 M5,7 L7,5" stroke="#edf0ed" stroke-width="1.8"/></pattern>';fallback.prepend(defs);
+for(const f of features){
+ const d=f.properties,id=d.geoid,p=document.createElementNS(NS,'path'),path=makePath(f.geometry);pathMap.set(id,path);p.setAttribute('d',path);p.setAttribute('fill-rule','evenodd');p.dataset.geoid=id;
+ if(d.kind==='scsd'){p.setAttribute('class','overlap-outline');p.setAttribute('stroke',color(d.total));over.append(p)}else{
+  p.setAttribute('class','district-shape');p.setAttribute('fill',color(d.total));base.append(p)
+ }
+ shapeMap.set(id,p);
+ p.addEventListener('pointerenter',()=>{if(!drag?.moved)setHover(id)});
+ p.addEventListener('pointerleave',()=>{if(!drag?.moved)setHover(null)});
+ p.addEventListener('click',e=>{if(!suppressClick){e.stopPropagation();pin(id)}})
+}
+fallback.addEventListener('click',()=>{if(!suppressClick)clear()});
+let drag=null,suppressClick=false;
+function svgPoint(e){const pt=fallback.createSVGPoint();pt.x=e.clientX;pt.y=e.clientY;return pt.matrixTransform(fallback.getScreenCTM().inverse())}
+fallback.addEventListener('pointerdown',e=>{if(e.button!==0&&e.pointerType==='mouse')return;drag={x:e.clientX,y:e.clientY,box:box.slice(),at:svgPoint(e),id:e.pointerId,moved:false};suppressClick=false;});
+fallback.addEventListener('pointermove',e=>{if(!drag||drag.id!==e.pointerId)return;if(!drag.moved&&Math.hypot(e.clientX-drag.x,e.clientY-drag.y)<5)return;if(!drag.moved){drag.moved=true;fallback.classList.add('dragging');fallback.setPointerCapture(e.pointerId);if(!pinned){hover=null;renderState(null)}}const scale=fallback.getScreenCTM().a;box=[drag.box[0]-(e.clientX-drag.x)/scale,drag.box[1]-(e.clientY-drag.y)/scale,drag.box[2],drag.box[3]];setBox()});
+function endDrag(e){if(!drag)return;suppressClick=drag.moved;drag=null;fallback.classList.remove('dragging');if(suppressClick)setTimeout(()=>{suppressClick=false},100)}
+fallback.addEventListener('pointerup',endDrag);fallback.addEventListener('pointercancel',endDrag);
+function zoomFallback(mult,at){const oldW=box[2],oldH=box[3],newW=Math.min(initial[2]*2,Math.max(initial[2]/35,oldW*mult)),ratio=newW/oldW;const p=at||{x:box[0]+oldW/2,y:box[1]+oldH/2};box=[p.x-(p.x-box[0])*ratio,p.y-(p.y-box[1])*ratio,newW,oldH*ratio];setBox()}
+fallback.addEventListener('wheel',e=>{e.preventDefault();zoomFallback(e.deltaY<0?.83:1.2,svgPoint(e))},{passive:false});
+function boundsFor(f){const b=[Infinity,Infinity,-Infinity,-Infinity];for(const p of f.geometry.coordinates)for(const r of p)for(const [x,y] of r){b[0]=Math.min(b[0],x);b[1]=Math.min(b[1],y);b[2]=Math.max(b[2],x);b[3]=Math.max(b[3],y)}return b}
+function focusDistrict(id){const f=byId.get(id);if(!f)return;const b=boundsFor(f);if(onlineReady){onlineMap.fitBounds([[b[0],b[1]],[b[2],b[3]]],{padding:75,maxZoom:10,duration:500})}else{const [x,y]=project(b[0],b[3]),[x2,y2]=project(b[2],b[1]);const w=Math.max(x2-x,initial[2]/15),h=Math.max(y2-y,initial[3]/15),aspect=initial[2]/initial[3],nw=Math.min(initial[2],Math.max(w*1.6,h*1.6*aspect)),nh=nw/aspect;box=[(x+x2)/2-nw/2,(y+y2)/2-nh/2,nw,nh];setBox()}}
+el('zoom-in').addEventListener('click',()=>onlineReady?onlineMap.zoomIn({duration:200}):zoomFallback(.72));
+el('zoom-out').addEventListener('click',()=>onlineReady?onlineMap.zoomOut({duration:200}):zoomFallback(1.38));
+el('reset').addEventListener('click',()=>{clear();if(onlineReady){onlineMap.fitBounds([[allBounds[0],allBounds[1]],[allBounds[2],allBounds[3]]],{padding:45,duration:450})}else{box=initial.slice();setBox()}});
+
+// Accessible district name search works without map tiles or a mouse.
+const search=el('district-search'),results=el('search-results'),clearSearch=el('clear-search');let displayed=[];
+function searchMatches(q){const s=q.toLowerCase().trim();return ordered.filter(f=>[f.properties.name,f.properties.census_name].some(n=>n.toLowerCase().includes(s))).slice(0,12)}
+function paintResults(){const q=search.value.trim();clearSearch.hidden=!q;if(!q){results.hidden=true;results.replaceChildren();return}displayed=searchMatches(q);results.replaceChildren();if(!displayed.length)add('li',results,{class:'no-result'},'No matching districts');for(const f of displayed){const d=f.properties,li=add('li',results),btn=add('button',li,{type:'button'},d.name);add('span',btn,{class:'result-rate'},rateText(d.total));btn.addEventListener('click',()=>choose(f));}results.hidden=false}
+function choose(f){search.value=f.properties.name;results.hidden=true;clearSearch.hidden=false;pin(f.properties.geoid,true)}
+search.addEventListener('input',paintResults);
+search.addEventListener('focus',()=>{if(search.value)paintResults()});
+search.addEventListener('keydown',e=>{if(e.key==='Enter'&&displayed.length&&!results.hidden){e.preventDefault();choose(displayed[0])}else if(e.key==='Escape')results.hidden=true;else if(e.key==='ArrowDown'&&!results.hidden){e.preventDefault();results.querySelector('button')?.focus()}})
+results.addEventListener('keydown',e=>{if(e.key==='Escape'){results.hidden=true;search.focus()}else if(e.key==='ArrowDown'||e.key==='ArrowUp'){e.preventDefault();const bs=[...results.querySelectorAll('button')],i=bs.indexOf(document.activeElement),j=i+(e.key==='ArrowDown'?1:-1);if(j<0)search.focus();else if(j<bs.length)bs[j].focus()}});
+clearSearch.addEventListener('click',()=>{search.value='';results.hidden=true;clearSearch.hidden=true;search.focus();clear()});
+document.addEventListener('pointerdown',e=>{if(!e.target.closest('.search-wrap'))results.hidden=true});
+
+// Enhance with MapLibre and a no-account, public OpenFreeMap basemap.
+// All district data and geometry remain embedded in this standalone document.
+function useOffline(){if(onlineReady)return;el('map-status').textContent='District boundaries · offline view';el('maplibre').classList.add('maplibre-hidden')}
+let failed=false;
+function initOnline(){try{
+ const map=onlineMap=new maplibregl.Map({container:'maplibre',style:'https://tiles.openfreemap.org/styles/positron',center:[-120.5,44.1],zoom:6,attributionControl:true,dragRotate:false,pitchWithRotate:false,renderWorldCopies:false});
+ map.touchZoomRotate.disableRotation();
+ map.on('load',()=>{
+  if(failed){map.remove();return}
+  const firstSymbol=map.getStyle().layers.find(l=>l.type==='symbol')?.id;
+  map.addSource('districts',{type:'geojson',data:data,tolerance:0.2,maxzoom:12,buffer:128});
+  map.addLayer({id:'district-fill',type:'fill',source:'districts',filter:['!=',['get','kind'],'scsd'],paint:{'fill-color':['get','color'],'fill-opacity':.85}},firstSymbol);
+  map.addLayer({id:'district-lines',type:'line',source:'districts',filter:['!=',['get','kind'],'scsd'],paint:{'line-color':'#655e57','line-width':['interpolate',['linear'],['zoom'],5,.7,9,1.15],'line-opacity':.9}},firstSymbol);
+  map.addLayer({id:'hs-active',type:'fill',source:'districts',filter:['==',['get','geoid'],''],paint:{'fill-color':['get','color'],'fill-opacity':.86}},firstSymbol);
+  map.addLayer({id:'hs-overlay-outline',type:'line',source:'districts',filter:['==',['get','kind'],'scsd'],paint:{'line-color':'#9d652d','line-width':2.4,'line-dasharray':[2,2]}},firstSymbol);
+  map.addLayer({id:'selected-border',type:'line',source:'districts',filter:['==',['get','geoid'],''],paint:{'line-color':'#13314a','line-width':3}},firstSymbol);
+  map.fitBounds([[allBounds[0],allBounds[1]],[allBounds[2],allBounds[3]]],{padding:42,duration:0});
+  onlineReady=true;el('maplibre').classList.remove('maplibre-hidden');fallback.style.visibility='hidden';el('map-status').hidden=true;
+  el('map-credit').textContent='District boundaries: U.S. Census Bureau, 2026';
+  if(active){renderState(active);if(pinned)focusDistrict(pinned)}
+  const hit=e=>{const hs=map.queryRenderedFeatures(e.point,{layers:['hs-overlay-outline','hs-active']});const fs=hs.length?hs:map.queryRenderedFeatures(e.point,{layers:['district-fill']});return fs[0]?.properties.geoid||null};
+  map.on('mousemove',e=>{const id=hit(e);map.getCanvas().style.cursor=id?'pointer':'';setHover(id)});
+  map.on('mouseout',()=>setHover(null));map.on('click',e=>{const id=hit(e);id?pin(id):clear()});
+ });
+ map.on('error',()=>{if(!onlineReady)useOffline()});
+ setTimeout(()=>{if(!onlineReady){failed=true;useOffline();try{map.remove()}catch(e){}}},12000);
+ }catch(e){useOffline()}}
+function loadOnline(){
+ const link=document.createElement('link');link.rel='stylesheet';link.href='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.css';document.head.append(link);
+ const script=document.createElement('script');script.src='https://unpkg.com/maplibre-gl@4.7.1/dist/maplibre-gl.js';script.async=true;script.onload=()=>{if(!failed)initOnline()};script.onerror=useOffline;document.head.append(script);
+ setTimeout(()=>{if(!onlineReady){failed=true;useOffline()}},16000);
+}
+if(new URLSearchParams(location.search).has('offline'))useOffline();else{el('map-status').textContent='Loading basemap…';loadOnline();}
+}
+startMap().catch(e=>{console.error(e);document.getElementById('map-status').textContent='District map did not load. Please refresh or try a current browser.';});
+</script>
+</body></html>
